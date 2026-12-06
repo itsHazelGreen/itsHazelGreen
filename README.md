@@ -1,7 +1,8 @@
 ## Hi, i'm Hazel 💫
 
-🎨 Professional artist. <br>
-Learning to code is just a side quest for character development.
+🎨 Professional artist <br>
+🎧 Fulltime XO 🎵<br>
+Learning to code is just a side quest for character development
 
 ## 💻 Currently exploring 
 
