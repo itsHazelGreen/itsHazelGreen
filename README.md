@@ -7,13 +7,13 @@ Learning to code is just a side quest for character development.
 
 - 🎮 **Game Development**
 - 🧠 **AI Infrastructure**
+- 🤖 **Agentic Systems Design**
 - 🔌 **Arduino & Embedded Systems**
 - 🌐 **IOT**
 
-## 📜 Current Status
-
 ```text
-Character Development: In Progress...
+Skills Development: In Progress...
+Current task: Bulding some simple (and cute) tools to learn the basics.
 New skills unlocked: 0 / ∞
-Main Quest: Keep Creating.
+Main Quest: Keep Creating (and tryng to look a little smarter ✨).
 ```
