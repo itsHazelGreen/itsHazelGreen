@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, i'm Hazel✨
 
-<!--
-**itsHazelGreen/itsHazelGreen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎨 Professional artist. 
+Learning to code is just a side quest for character development.
 
-Here are some ideas to get you started:
+## 🎮 Things I want to explore
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎮 **Game Development**
+- 🧠 **AI Infrastructure**
+- 🔌 **Arduino & Embedded Systems**
+- 🌐 **IOT**
+
+## 📜 Current Status
+
+```text
+Character Development: In Progress...
+New skills unlocked: 0 / ∞
+Main Quest: Keep Creating.
+```
