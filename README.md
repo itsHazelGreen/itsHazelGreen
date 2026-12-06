@@ -2,6 +2,7 @@
 
 🎨 Professional artist <br>
 🎧 Fulltime XO 🎵<br>
+<br>
 Learning to code is just a side quest for character development
 
 ## 💻 Currently exploring 
