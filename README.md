@@ -23,7 +23,7 @@ Main Quest: Keep Creating (and tryng to look a little smarter ✨).
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" alt="C#" />
   <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" width="50" alt=".NET" />
-  <img src="https://godotengine.org/assets/press/icon_color.svg" alt="Godot Engine" width="100">
+  <img src="https://godotengine.org/assets/press/icon_color.svg" alt="Godot Engine" width="50">
   <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="50" alt="Arduino" />
 </p>
 
